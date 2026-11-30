@@ -1,0 +1,6 @@
+{
+  "name": "Zakovat o'yna",
+  "description": "Telefon va kompyuterlar uchun intellektual o'yin: rasmli, audioli va videoli Zakovat, topishmoqlar, krosvord hamda mantiqiy savollar AI boshlovchi bilan.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
